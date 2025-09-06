@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "customteams",
+	"version": "${version}",
+	"name": "Custom Teams",
+	"description": "Custom Teams Mod by Jayesh20 for Minecraft",
+	"authors": [
+		"Jayesh20"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/customteams/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.refuge.customteams.CustomTeams"
+		],
+		"fabric-datagen": [
+			"net.refuge.customteams.CustomTeamsDataGenerator"
+		],
+        "client": [
+          "net.refuge.customteams.CustomTeamsClient"
+        ]
+	},
+	"mixins": [
+		"customteams.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
